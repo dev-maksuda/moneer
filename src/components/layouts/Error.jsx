@@ -1,5 +1,5 @@
 import React from 'react'
-import bg from '../../assets/images/errorbg.png'
+import bg from '../../assets/images/error-bg.png'
 import bg2 from '../../assets/images/error_bg-2.png'
 import Image from '../utils/Image'
 import { Link } from 'react-router'
