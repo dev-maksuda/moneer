@@ -3,7 +3,7 @@
 @theme {
 
   /* ========== linear gradient start here ========== */
-  --error-btn-bg: 110deg, #5F5FFF 17.83%, #4600B1 90.11%;
+  --error-btn-linearbg: 110deg, #5F5FFF 17.83%, #4600B1 90.11%;
   /* ========== linear gradient end here ========== */
 
   /* ========== font family start here ========== */
