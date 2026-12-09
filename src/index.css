@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
-@theme {
+:root {
+  --error-btn-linear: 110deg, #5F5FFF 17.83%, #4600B1 90.11%;
+}
 
-  /* ========== linear gradient start here ========== */
-  --error-btn-linearbg: 110deg, #5F5FFF 17.83%, #4600B1 90.11%;
-  /* ========== linear gradient end here ========== */
+@theme {
 
   /* ========== font family start here ========== */
   --font-montserrat: "Montserrat", sans-serif;
