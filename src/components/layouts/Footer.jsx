@@ -70,7 +70,7 @@ const Footer = () => {
           </div>
           <div className="sm:col-span-2 lg:col-span-1">
             <Heading varient='h3' text="Recent News" className='capitalize mt-2 font-montserrat font-bold leading-normal text-white text-2xl' />
-            <div className="mt-5.5 grid gird-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-x-10 gap-y-[14px]">
+            <div className="mt-5.5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-x-10 gap-y-[14px]">
               {recentNews.map((item)=>(
                 <RecentNewsard key={item.id} title={item.title} url={item.url} publishedDate={item.publishDate} />
               ))}

@@ -125,7 +125,7 @@ const ContactBody = () => {
             varient="h3"
             className="font-montserrat font-bold text-[34px] text-black_2 text-center"
           />
-          <paragraph
+          <Paragraph
             text="Ut feugiat dictum consequat. Aenean varius, augue malesuada eleifend faucibus"
             className="text-center mt-6"
           />

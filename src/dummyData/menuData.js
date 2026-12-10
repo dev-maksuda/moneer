@@ -26,7 +26,7 @@ export const menuData = [
     },
     {
         id:6,
-        text:'contact us',
-        url:"/contact-us"
+        text:'contact',
+        url:"/contact"
     }
 ]

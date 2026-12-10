@@ -46,14 +46,14 @@ export const recentNews = [
     },
 
     {
-        id:1,
+        id:2,
         title:"How to build an exemplary crypto exchange…",
         url:"#",
         publishDate: "June 8, 2021"
     },
 
     {
-        id:1,
+        id:3,
         title:"Ethereum’s Ist Hard Fork, Important Updates…",
         url:"#",
         publishDate: "June 7, 2021"
