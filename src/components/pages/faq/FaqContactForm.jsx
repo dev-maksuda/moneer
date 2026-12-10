@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Heading from "../../utils/Heading";
 import Input from "../../utils/Input";
 import Image from "../../utils/Image";
-import form_shape from "../../../assets/images/form_shape.webp";
+import form_shape from "../../../assets/images/form-shape.webp";
 
 const FaqContactForm = () => {
   const [formData, setFormData] = useState({

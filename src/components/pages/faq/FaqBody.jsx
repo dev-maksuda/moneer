@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import Heading from "../../utils/Heading";
-import Peragraph from "../../utils/Peragraph";
+import Paragraph from "../../utils/Paragraph";
 import { faqData } from "../../../dummyData/faqData";
 import { FaBars } from "react-icons/fa";
 import { IoClose } from "react-icons/io5";
@@ -34,7 +34,7 @@ const FaqBody = () => {
           varient="h2"
           text="Frequently Asked Questions"
         />
-        <Peragraph
+        <Paragraph
           className="text-center max-w-[775px] mx-auto mt-3"
           text="Nullam vestibulum, justo vitae varius interdum, nibh turpis eleifend tellus, sit amet porttitor orci erat vitae odio. Duis sapien metus, egestas rhoncus metus id, dignissim malesuada eros"
         />
@@ -107,7 +107,7 @@ const FaqBody = () => {
                       text={contentItem.title}
                       varient="h4"
                     />
-                    <Peragraph className="mt-3" text={contentItem.content} />
+                    <Paragraph className="mt-3" text={contentItem.content} />
                   </div>
                 ))}
             </motion.div>

@@ -1,5 +1,5 @@
 import React from 'react'
-import breadCrumbBg from '../../assets/images/breadCrumbBg.png'
+import breadCrumbBg from '../../assets/images/BreadCrumbBg.jpg'
 import { Link } from 'react-router'
 import { FaChevronRight } from "react-icons/fa";
 
