@@ -1,19 +1,16 @@
 @import "tailwindcss";
 
-@theme {
-    /* font family start here */
-  --font-montserrat: "Montserrat", sans-serif; 
-  --font-lato: "Lato", sans-serif; 
-  /* font family end here */
-
-    /* linear gradient start here */
-  --error-btn-linearbg: 110deg, #5F5FFF 17.83%, #460061 90.11%;
+:root {
+  --error-btn-linear: 110deg, #5F5FFF 17.83%, #4600B1 90.11%;
   --nav-hover-linear: 167deg, #FF3570 -3.61%, #FF6F33 86.04%;
   --footer-linearbg: 286deg, #2A2AFF -70.7%, #550096 78.49%;
-  --formSubmit-linear-bg: to right, #FF357D , #FF6F33;
-  /* linear gradient end here */
+  --formSubmit-linear-bg: to right, #FF357D, #FF6F33;
+}
 
-    /* colort start here */
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-lato: "Lato", sans-serif;
+
   --color-primary: #141778;
   --color-secondary: #FF5851;
   --color-orange: #F7931A;
@@ -21,10 +18,8 @@
   --color-gray_2: #727272;
   --color-black_2: #000619;
   --color-blue_1: #1920E0;
-  /*  color end here */
 
-  /* responsive screen start here  */
-   --breakpoint-*: initial;
+  --breakpoint-*: initial;
   --breakpoint-xs: 400px;
   --breakpoint-sm: 576px;
   --breakpoint-md: 768px;
@@ -34,26 +29,24 @@
   --breakpoint-3xl: 1600px;
   --breakpoint-4xl: 1760px;
   --breakpoint-5xl: 1920px;
-  /* responsive screen end here  */
 }
 
-.container{
+.container {
   max-width: 1106px;
   margin: 0 auto;
 }
 @media (max-width: 767.99px) {
-  .container{
+  .container {
     padding: 0 16px;
   }
 }
-
-@media (min-width: 768px) and (max-width:1153.99px) {
-  .container{
+@media (min-width: 768px) and (max-width: 1153.99px) {
+  .container {
     padding: 0 24px;
   }
 }
 @media (min-width: 1154px) {
-  .container{
+  .container {
     padding: 0 0;
   }
 }
