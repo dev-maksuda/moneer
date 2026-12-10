@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import Heading from "../../utils/Heading";
 import { FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
-import Peragraph from "../../utils/Peragraph";
+import Paragraph from "../../utils/Paragraph";
 import Input from "../../utils/Input";
 
 const data = [
@@ -125,7 +125,7 @@ const ContactBody = () => {
             varient="h3"
             className="font-montserrat font-bold text-[34px] text-black_2 text-center"
           />
-          <Peragraph
+          <paragraph
             text="Ut feugiat dictum consequat. Aenean varius, augue malesuada eleifend faucibus"
             className="text-center mt-6"
           />
